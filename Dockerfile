@@ -1,4 +1,4 @@
-FROM linuxserver/brave:1.101.66-ls152
+FROM linuxserver/brave:1.101.67-ls153
 
 # Brave runs on Xwayland instead of as a Wayland client. The Selkies 2.3.0 compositor doesn't keep a
 # Wayland client's popups on the screen (selkies-project/selkies#721): submenus opened off-screen and
